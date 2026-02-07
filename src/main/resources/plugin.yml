@@ -1,0 +1,4 @@
+name: Outposts_API
+version: '1.0-SNAPSHOT'
+main: net.robarm.outposts_API.Outposts_API
+api-version: '1.20'
